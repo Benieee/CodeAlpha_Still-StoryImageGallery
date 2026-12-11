@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f2">
+  <title>Still &amp; Story — Photo Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Still and Story home">still<span>&amp;</span>story</a>
+      <span class="top-note">A collection of moments</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">The visual journal · No. 01</p>
+          <h1 id="page-title">Out there,<br>in here.</h1>
+        </div>
+        <p class="intro-copy">A little archive of places, quiet details, and the light that makes us stop for a moment.</p>
+      </section>
+
+      <section aria-label="Photo gallery">
+        <div class="gallery-toolbar">
+          <nav class="filters" aria-label="Filter photos by category">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All frames</button>
+            <button class="filter-button" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+            <button class="filter-button" type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+            <button class="filter-button" type="button" data-filter="still-life" aria-pressed="false">Still life</button>
+          </nav>
+          <span class="photo-count" aria-live="polite"></span>
+        </div>
+        <div class="gallery" id="gallery">
+          <article class="photo-card" data-category="nature">
+            <button class="photo-button" type="button" aria-label="View Golden hour, nature">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Mountain lake reflecting a range beneath a warm evening sky" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Golden hour</h2><span>Nature</span></div>
+          </article>
+          <article class="photo-card" data-category="architecture">
+            <button class="photo-button" type="button" aria-label="View Lines of home, architecture">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Quiet modern interior with sculptural furniture and natural light" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Lines of home</h2><span>Architecture</span></div>
+          </article>
+          <article class="photo-card" data-category="still-life">
+            <button class="photo-button" type="button" aria-label="View Sunday, slowly, still life">
+              <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Soft pink flowers gathered in a sunlit arrangement" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Sunday, slowly</h2><span>Still life</span></div>
+          </article>
+          <article class="photo-card" data-category="nature">
+            <button class="photo-button" type="button" aria-label="View The long way, nature">
+              <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Deer standing in a green forest clearing" loading="lazy">
+            </button>
+            <div class="card-label"><h2>The long way</h2><span>Nature</span></div>
+          </article>
+          <article class="photo-card" data-category="architecture">
+            <button class="photo-button" type="button" aria-label="View A quieter angle, architecture">
+              <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Geometric concrete architecture framed against the sky" loading="lazy">
+            </button>
+            <div class="card-label"><h2>A quieter angle</h2><span>Architecture</span></div>
+          </article>
+          <article class="photo-card" data-category="still-life">
+            <button class="photo-button" type="button" aria-label="View Small rituals, still life">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Freshly brewed coffee on a wooden table" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Small rituals</h2><span>Still life</span></div>
+          </article>
+          <article class="photo-card" data-category="nature">
+            <button class="photo-button" type="button" aria-label="View Blue, then blue, nature">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Open landscape beneath a hazy blue sky" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Blue, then blue</h2><span>Nature</span></div>
+          </article>
+          <article class="photo-card" data-category="architecture">
+            <button class="photo-button" type="button" aria-label="View Sunlit geometry, architecture">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Minimalist white house opening onto a garden" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Sunlit geometry</h2><span>Architecture</span></div>
+          </article>
+          <article class="photo-card" data-category="still-life">
+            <button class="photo-button" type="button" aria-label="View Gathered light, still life">
+              <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A calm, candlelit table set with flowers and thoughtful details" loading="lazy">
+            </button>
+            <div class="card-label"><h2>Gathered light</h2><span>Still life</span></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Still &amp; Story</span>
+      <span>Collected with care · 2025</span>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <div class="lightbox-top">
+      <span class="lightbox-count" id="lightbox-count"></span>
+      <button class="lightbox-close" type="button" aria-label="Close image viewer">&times;</button>
+    </div>
+    <div class="lightbox-stage">
+      <button class="lightbox-arrow" type="button" data-direction="-1" aria-label="Previous image">&#8592;</button>
+      <img class="lightbox-image" id="lightbox-image" alt="">
+      <button class="lightbox-arrow" type="button" data-direction="1" aria-label="Next image">&#8594;</button>
+    </div>
+    <div class="lightbox-bottom"><p class="lightbox-caption" id="lightbox-caption"></p></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
